@@ -1,3 +1,8 @@
+`\begin{open soure leermateriaal}`
 
-Welcome to the wiskunde.opmaat wiki!
+
+Wiskunde Op Maat wilt open-source leermateriaal tot stand brengen voor het secundair onderwijs. 
+
+
+`\end{invlulboeken}`
 
