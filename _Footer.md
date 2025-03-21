@@ -1,0 +1,1 @@
+![](https://wiskunde.opmaat.org/website/inhoud/xmPictures/logo_wom_undertitle.png)
